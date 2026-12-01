@@ -2,7 +2,7 @@
 
 A compiled question bank for **B.Sc. CSIT, II Semester, Tribhuvan University**, built from past papers (2075–2082). Questions are organised unit by unit, with a question pattern guide for each subject to help with revision.
 
-📄 **File:** `2nd_sem_questions_final.pdf`
+📄 **File:** `2nd_sem_questions_final_1.pdf`
 
 ## Subjects covered
 
