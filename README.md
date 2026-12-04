@@ -1,51 +1,25 @@
-# B.Sc. CSIT Second Semester Question Bank (TU)
+B.Sc. CSIT Study Materials (TU)
+A collection of study materials for B.Sc. CSIT (Tribhuvan University) students. This repository contains compiled question banks from past TU exam papers to help with exam preparation, revision, and practice.
 
-A compiled question bank for **B.Sc. CSIT, II Semester, Tribhuvan University**, built from past papers (2075–2082). Questions are organised unit by unit, with a question pattern guide for each subject to help with revision.
+Contents
+This repository includes semester-wise question bank PDFs. Depending on the file, they may include:
 
-📄 **File:** `2nd_sem_questions_final_1.pdf`
+Subject-wise question pattern guides
+Chapter/unit-wise past questions
+Year and marks labeled for each question
+Clickable table of contents, bookmarks, and page numbers
+How to Use
+Open the relevant question bank PDF.
+Use the table of contents or bookmarks to navigate to your subject/unit.
+Review recurring topics and practice past questions.
+Cross-check with official TU syllabus, textbooks, class notes, and original past papers.
+Disclaimer
+These materials are provided for educational reference and revision purposes only.
 
-## Subjects covered
-
-| Subject | Code |
-|---|---|
-| Discrete Structure | CSC165 |
-| Object Oriented Programming | CSC166 |
-| Microprocessor | CSC167 |
-| Mathematics II | MTH 168 |
-| Statistics I | STA169 |
-
-## What's inside
-
-Each subject has two parts:
-
-1. **Question Pattern Guide**
-   - Chapters ranked by average marks per paper
-   - Topics listed by how often they were asked (most frequent first)
-   - Rarely asked topics that could still appear, grouped by importance
-   - Possible combined questions
-2. **Chapter-wise Past Questions**
-   - Every question placed under its official syllabus unit (Unit 1, Unit 2, ...)
-   - Each unit starts on a new page
-   - Every question ends with its year and marks, **highlighted in bold** (for example, **(2082, 10 marks)**)
-
-The PDF also has a cover page, a clickable table of contents, bookmarks, and page numbers with the subject name on every page.
-
-## How to use it
-
-- Open the table of contents and jump to your subject.
-- Read the Question Pattern Guide first to see which chapters carry the most marks.
-- Practise the chapter-wise questions, focusing on the highlighted recent years.
-
-## Disclaimer
-
-This question bank is a **study aid for reference and revision only**. It is an unofficial, student-compiled collection and is not affiliated with or approved by Tribhuvan University, the Institute of Science and Technology, or the original paper setters.
-
-- It may contain typing mistakes, incomplete or garbled data (for example, missing matrices or vectors), duplicated or missing questions, wrong unit placement, or inaccurate marks and year labels.
-- The Question Pattern Guide is based only on past trends. It is a guess and not a prediction, and it does not guarantee that any question will appear in your exam.
-- Syllabus and exam patterns can change. Always check the latest official syllabus and notices.
-- **Please do not rely on this alone.** Use it together with your textbooks, class notes, teachers' guidance, and official past papers.
-- It is provided "as is", without any warranty. The author is not responsible for any loss or consequences resulting from its use.
-
-## Found a mistake?
-
-Please open an **Issue** with the subject, unit, and question details so it can be fixed.
+Unofficial: Student-compiled resources, not affiliated with, endorsed by, or approved by Tribhuvan University or any official authority.
+Possible errors: May contain typing mistakes, formatting issues, missing/duplicated questions, incorrect unit placement, inaccurate marks/year labels, or incomplete content.
+Not a prediction: Question trends/patterns are based on past papers only and do not guarantee future exam questions.
+Verify officially: Always refer to the latest official TU syllabus, notices, textbooks, and past papers.
+No warranty: Provided "as is", without warranty. The author/contributors are not responsible for any loss or consequences resulting from use.
+Reporting Issues
+Found a mistake or missing question? Please open an Issue with the file name, subject, page/unit, and correction details.
